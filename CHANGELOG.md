@@ -1,3 +1,30 @@
+## [1.5.34](https://github.com/JaCraig/Woodchuck/compare/v1.5.33...v1.5.34) (2026-12-04)
+
+### Bug Fixes
+
+* bump @semantic-release/github in the dependencies group ([1c32ba4](https://github.com/JaCraig/Woodchuck/commit/1c32ba4da59705d5d4071cb8142e56aeddbefb26))
+* bump brace-expansion from 2.1.4 to 2.1.7 ([da4d02d](https://github.com/JaCraig/Woodchuck/commit/da4d02dc0b6a025b3d4f2b9bc4c33c8b833f7f2c))
+* bump brace-expansion from 2.1.7 to 2.1.8 ([4202782](https://github.com/JaCraig/Woodchuck/commit/420278236dd4c761c89d3ecc4e7663f232b30366))
+* bump cross-spawn from 7.0.6 to 7.1.2 ([9656137](https://github.com/JaCraig/Woodchuck/commit/965613722cb5e49021991d74539f34839648e42d))
+* bump handlebars from 4.7.9 to 4.7.10 ([4ed48b4](https://github.com/JaCraig/Woodchuck/commit/4ed48b4e273306426398da940e16f5f3f3d3bf06))
+* bump markdown-it from 14.3.0 to 14.3.2 ([8b88327](https://github.com/JaCraig/Woodchuck/commit/8b8832746580dc3e132bfdb9bc71b3d0a401c16d))
+* bump markdown-it from 14.3.2 to 14.3.3 ([aed0a70](https://github.com/JaCraig/Woodchuck/commit/aed0a70076f3a80915c2cdd9dfb9d4b5a4ca3f70))
+* bump rollup from 4.63.6 to 4.64.2 in the dependencies group ([39cd34c](https://github.com/JaCraig/Woodchuck/commit/39cd34c7baff3e0e59af7e70fda1c63174327e23))
+* bump rollup from 4.65.0 to 4.66.0 in the dependencies group ([d3b7690](https://github.com/JaCraig/Woodchuck/commit/d3b7690d468561536e0a0b49963eec217174a246))
+* bump rollup from 4.67.5 to 4.68.2 in the dependencies group ([6629919](https://github.com/JaCraig/Woodchuck/commit/662991919d28e9359c7e764c3c45313393dce59d))
+* bump rollup from 4.68.7 to 4.68.8 in the dependencies group ([bc51790](https://github.com/JaCraig/Woodchuck/commit/bc51790867c8e81835d382de62ad8fa6261395ea))
+* bump serialize-javascript from 7.0.5 to 7.1.4 ([70f7875](https://github.com/JaCraig/Woodchuck/commit/70f7875b5e7443bbd6f336415ec39d26e293baac))
+* bump terser from 5.51.2 to 5.51.4 ([8eeaccf](https://github.com/JaCraig/Woodchuck/commit/8eeaccf0b988f860c5aadcf62fb38b96b0676db8))
+* bump the dependencies group with 2 updates ([4fedbb9](https://github.com/JaCraig/Woodchuck/commit/4fedbb9afad97c5bf02a21c61f629f96784df006))
+* bump the dependencies group with 2 updates ([d6ba90a](https://github.com/JaCraig/Woodchuck/commit/d6ba90a2ac26635665060a317bfdf4c067c1fd2a))
+* bump the dependencies group with 2 updates ([7c5078c](https://github.com/JaCraig/Woodchuck/commit/7c5078c034b217e97208bc2d55e4f368c8ee5db0))
+* bump the dependencies group with 2 updates ([e5b727a](https://github.com/JaCraig/Woodchuck/commit/e5b727a00d516a96d17af98e868a047650ceed45))
+* bump the dependencies group with 3 updates ([6d704d1](https://github.com/JaCraig/Woodchuck/commit/6d704d1045e71c62b12a66fdbe00c13b811c37a0))
+* bump the dependencies group with 3 updates ([425bccb](https://github.com/JaCraig/Woodchuck/commit/425bccb029da678c85953526034e2e365e25cd5c))
+* bump undici from 6.28.0 to 6.29.0 ([83397d9](https://github.com/JaCraig/Woodchuck/commit/83397d999b9cd7609393d8a3f050e9230ea7baaf))
+* bump undici from 6.29.0 to 6.29.1 ([7076472](https://github.com/JaCraig/Woodchuck/commit/7076472c4f643922ecc3aa843d4a29e9ebda2adc))
+* **lint:** add ESLint configuration and dependencies ([e1c73c3](https://github.com/JaCraig/Woodchuck/commit/e1c73c35068ef313faba2f81b9dd339afb3798cd))
+
 ## [1.5.33](https://github.com/JaCraig/Woodchuck/compare/v1.5.32...v1.5.33) (2026-09-25)
 
 
